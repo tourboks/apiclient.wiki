@@ -1,5 +1,3 @@
-# Apply tag to commit
-
 List all git tags  
 ```git show-ref --tags```
 
