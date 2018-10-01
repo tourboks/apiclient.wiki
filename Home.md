@@ -28,7 +28,7 @@ Set HEAD back to whatever you want it to be
 
 ## Delete a git tag
 Delete the remote tag  
-git push --delete origin tagname
+```git push --delete origin tagname```
 
 Delete the local tag  
-git tag --delete tagname
+```git tag --delete tagname```
