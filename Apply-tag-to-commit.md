@@ -1,4 +1,4 @@
-List all git tags  
+## List all git tags  
 ```git show-ref --tags```
 
 ## Add tag to a new commit
