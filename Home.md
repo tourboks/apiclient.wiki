@@ -1,11 +1,11 @@
-Apply tag to commit quick reference
+# Apply tag to commit quick reference
 
-# list all git tags
-git show-ref --tags
+list all git tags
+```git show-ref --tags```
 
-Add tag to a new commit
+## Add tag to a new commit
 
-# add the tag
+add the tag
 git tag -a v1.2 -m"v1.2"
 
 # push tags to remote branch
