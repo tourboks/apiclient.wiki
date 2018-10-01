@@ -1,4 +1,4 @@
-# Apply tag to commit quick reference
+# Apply tag to commit
 
 List all git tags  
 ```git show-ref --tags```
@@ -11,7 +11,7 @@ Add the tag
 Push tags to remote branch  
 ```git push origin --tags```
 
-##Add tag to an existing commit
+## Add tag to an existing commit
 Set the HEAD to the old commit that we want to tag  
 ```git checkout 9fceb02```
 
