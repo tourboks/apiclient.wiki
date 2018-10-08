@@ -4,7 +4,7 @@
 ## Add tag to a new commit
 
 Add the tag  
-```git tag -a v1.2 -m"v1.2"```
+```git tag -a 1.3 -m"1.3"```
 
 Push tags to remote branch  
 ```git push origin --tags```
